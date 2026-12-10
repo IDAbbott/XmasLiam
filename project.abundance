@@ -1,1076 +1,1081 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "c5411ffe-9137-430e-907a-a245bb34e0e5",
-    "name": "XmasLiam",
-    "ioValues": [
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "c5411ffe-9137-430e-907a-a245bb34e0e5",
+  "name": "XmasLiam",
+  "ioValues": [
+    {
+      "name": "Input",
+      "ioValue": 101
+    },
+    {
+      "name": "Name",
+      "ioValue": "Liam",
+      "currentEquation": "Liam"
+    }
+  ],
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-1",
+      "ioValues": [
         {
-            "name": "Input",
-            "ioValue": 135
-        },
-        {
-            "name": "Name",
-            "ioValue": "Jayden",
-            "currentEquation": "Jayden"
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
-    ],
-    "topLevel": true,
-    "allAtoms": [
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.446,
+      "y": 0.1936,
+      "uniqueID": "id-298",
+      "ioValues": [
         {
-            "atomType": "Output",
-            "x": 0.98,
-            "y": 0.5,
-            "uniqueID": "id-1",
-            "ioValues": [
-                {
-                    "name": "number or geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Extrude",
-            "x": 0.446,
-            "y": 0.1936,
-            "uniqueID": "id-298",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "height",
-                    "ioValue": 4
-                }
-            ]
+          "name": "height",
+          "ioValue": 4
+        }
+      ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.8671,
+      "y": 0.7617,
+      "uniqueID": "id-380",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Export",
-            "x": 0.8671,
-            "y": 0.7617,
-            "uniqueID": "id-380",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "File Type",
-                    "ioValue": "STEP",
-                    "currentEquation": "STEP"
-                },
-                {
-                    "name": "Resolution (dpi)",
-                    "ioValue": 96
-                },
-                {
-                    "name": "STL Tolerance",
-                    "ioValue": 0.05
-                },
-                {
-                    "name": "Part Name",
-                    "ioValue": "XmasArlen",
-                    "currentEquation": "XmasArlen"
-                }
-            ],
-            "type": null,
-            "resolution": 96,
-            "importIndex": 0,
-            "partName": "XmasArlen"
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
         },
         {
-            "atomType": "Rectangle",
-            "x": 0.2069,
-            "y": 0.2862,
-            "uniqueID": "id-392",
-            "ioValues": [
-                {
-                    "name": "x length",
-                    "ioValue": 135
-                },
-                {
-                    "name": "y length",
-                    "ioValue": 37
-                }
-            ]
+          "name": "Resolution (dpi)",
+          "ioValue": 96
         },
         {
-            "atomType": "Text",
-            "x": 0.0929,
-            "y": 0.4479,
-            "uniqueID": "id-393",
-            "ioValues": [
-                {
-                    "name": "Font Size",
-                    "ioValue": 44
-                },
-                {
-                    "name": "Text",
-                    "ioValue": "Jayden",
-                    "currentEquation": "Douglas"
-                },
-                {
-                    "name": "Font Family",
-                    "ioValue": "PACIFICO",
-                    "currentEquation": "PACIFICO"
-                }
-            ],
-            "fontFamily": "PACIFICO",
-            "selectedFontIndex": 7
+          "name": "STL Tolerance",
+          "ioValue": 0.05
         },
         {
-            "atomType": "Rectangle",
-            "x": 0.1984,
-            "y": 0.2032,
-            "uniqueID": "id-394",
-            "ioValues": [
-                {
-                    "name": "x length",
-                    "ioValue": 145
-                },
-                {
-                    "name": "y length",
-                    "ioValue": 50
-                }
-            ]
+          "name": "Part Name",
+          "ioValue": "Liam",
+          "currentEquation": "Xmas"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Xmas"
+    },
+    {
+      "atomType": "Rectangle",
+      "x": 0.2069,
+      "y": 0.2862,
+      "uniqueID": "id-392",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 101
         },
         {
-            "atomType": "Difference",
-            "x": 0.337,
-            "y": 0.2298,
-            "uniqueID": "id-395",
-            "ioValues": [
-                {
-                    "name": "retain",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "remove",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "name": "y length",
+          "ioValue": 37
+        }
+      ]
+    },
+    {
+      "atomType": "Text",
+      "x": 0.0929,
+      "y": 0.4479,
+      "uniqueID": "id-393",
+      "ioValues": [
+        {
+          "name": "Font Size",
+          "ioValue": 44
         },
         {
-            "atomType": "Move",
-            "x": 0.3064,
-            "y": 0.4564,
-            "uniqueID": "id-396",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "xDist",
-                    "ioValue": -67.5
-                },
-                {
-                    "name": "yDist",
-                    "ioValue": -19
-                },
-                {
-                    "name": "zDist",
-                    "ioValue": 0
-                }
-            ]
+          "name": "Text",
+          "ioValue": "Liam",
+          "currentEquation": "Douglas"
         },
         {
-            "atomType": "Move",
-            "x": 0.4171,
-            "y": 0.65,
-            "uniqueID": "id-397",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "xDist",
-                    "ioValue": -67.5
-                },
-                {
-                    "name": "yDist",
-                    "ioValue": 0
-                },
-                {
-                    "name": "zDist",
-                    "ioValue": 0
-                }
-            ]
+          "name": "Font Family",
+          "ioValue": "PACIFICO",
+          "currentEquation": "PACIFICO"
+        }
+      ],
+      "fontFamily": "PACIFICO",
+      "selectedFontIndex": 7
+    },
+    {
+      "atomType": "Rectangle",
+      "x": 0.1984,
+      "y": 0.2032,
+      "uniqueID": "id-394",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 111
         },
         {
-            "atomType": "Circle",
-            "x": 0.1898,
-            "y": 0.8415,
-            "uniqueID": "id-398",
-            "ioValues": [
-                {
-                    "name": "diameter",
-                    "ioValue": 6
-                }
-            ]
+          "name": "y length",
+          "ioValue": 50
+        }
+      ]
+    },
+    {
+      "atomType": "Difference",
+      "x": 0.337,
+      "y": 0.2298,
+      "uniqueID": "id-395",
+      "ioValues": [
+        {
+          "name": "retain",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Move",
-            "x": 0.3785,
-            "y": 0.8372,
-            "uniqueID": "id-399",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "xDist",
-                    "ioValue": 0
-                },
-                {
-                    "name": "yDist",
-                    "ioValue": 0
-                },
-                {
-                    "name": "zDist",
-                    "ioValue": 0
-                }
-            ]
+          "name": "remove",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.3064,
+      "y": 0.4564,
+      "uniqueID": "id-396",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Difference",
-            "x": 0.4931,
-            "y": 0.7043,
-            "uniqueID": "id-400",
-            "ioValues": [
-                {
-                    "name": "retain",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "remove",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "name": "xDist",
+          "ioValue": -50.5
         },
         {
-            "atomType": "Circle",
-            "x": 0.0963,
-            "y": 0.5564,
-            "uniqueID": "id-401",
-            "ioValues": [
-                {
-                    "name": "diameter",
-                    "ioValue": 50
-                }
-            ]
+          "name": "yDist",
+          "ioValue": -19
         },
         {
-            "atomType": "Rectangle",
-            "x": 0.0903,
-            "y": 0.6819,
-            "uniqueID": "id-402",
-            "ioValues": [
-                {
-                    "name": "x length",
-                    "ioValue": 25
-                },
-                {
-                    "name": "y length",
-                    "ioValue": 50
-                }
-            ]
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.4171,
+      "y": 0.65,
+      "uniqueID": "id-397",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Difference",
-            "x": 0.2318,
-            "y": 0.6287,
-            "uniqueID": "id-403",
-            "ioValues": [
-                {
-                    "name": "retain",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "remove",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "name": "xDist",
+          "ioValue": -50.5
         },
         {
-            "atomType": "Move",
-            "x": 0.1598,
-            "y": 0.6798,
-            "uniqueID": "id-404",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "xDist",
-                    "ioValue": 12.5
-                },
-                {
-                    "name": "yDist",
-                    "ioValue": 0
-                },
-                {
-                    "name": "zDist",
-                    "ioValue": 0
-                }
-            ]
+          "name": "yDist",
+          "ioValue": 0
         },
         {
-            "atomType": "Input",
-            "x": 0.0165,
-            "y": 0.1,
-            "uniqueID": "id-405",
-            "type": "number",
-            "options": []
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Circle",
+      "x": 0.1898,
+      "y": 0.8415,
+      "uniqueID": "id-398",
+      "ioValues": [
+        {
+          "name": "diameter",
+          "ioValue": 6
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.3785,
+      "y": 0.8372,
+      "uniqueID": "id-399",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Equation",
-            "x": 0.1872,
-            "y": 0.0649,
-            "uniqueID": "id-406",
-            "name": "x + y",
-            "ioValues": [
-                {
-                    "name": "x",
-                    "ioValue": 135
-                },
-                {
-                    "name": "y",
-                    "ioValue": 10
-                }
-            ],
-            "currentEquation": "x + y"
+          "name": "xDist",
+          "ioValue": 0
         },
         {
-            "atomType": "Equation",
-            "x": 0.1581,
-            "y": 0.3521,
-            "uniqueID": "id-407",
-            "name": "x / y",
-            "ioValues": [
-                {
-                    "name": "x",
-                    "ioValue": 135
-                },
-                {
-                    "name": "y",
-                    "ioValue": -2
-                }
-            ],
-            "currentEquation": "x / y"
+          "name": "yDist",
+          "ioValue": 0
         },
         {
-            "atomType": "Difference",
-            "x": 0.3456,
-            "y": 0.7191,
-            "uniqueID": "id-408",
-            "ioValues": [
-                {
-                    "name": "retain",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "remove",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Difference",
+      "x": 0.4931,
+      "y": 0.7043,
+      "uniqueID": "id-400",
+      "ioValues": [
+        {
+          "name": "retain",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "atomType": "Fusion",
-            "x": 0.7144,
-            "y": 0.3043,
-            "uniqueID": "id-409",
-            "ioValues": [
-                {
-                    "name": "Shape 1",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Shape2",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ],
-            "unionType": "Fusion"
+          "name": "remove",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Circle",
+      "x": 0.0963,
+      "y": 0.5564,
+      "uniqueID": "id-401",
+      "ioValues": [
+        {
+          "name": "diameter",
+          "ioValue": 50
+        }
+      ]
+    },
+    {
+      "atomType": "Rectangle",
+      "x": 0.0903,
+      "y": 0.6819,
+      "uniqueID": "id-402",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 25
         },
         {
-            "atomType": "GitHubMolecule",
-            "x": 0.2104,
-            "y": 0.5138,
-            "uniqueID": "id-410",
-            "name": "Label_Bounding_Box",
-            "ioValues": [
-                {
-                    "name": "Shape",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Font_Size",
-                    "ioValue": 34
-                },
-                {
-                    "name": "Decimals",
-                    "ioValue": 1
-                }
-            ],
-            "topLevel": false,
-            "allAtoms": [
-                {
-                    "atomType": "Output",
-                    "x": 0.98,
-                    "y": 0.5,
-                    "uniqueID": "id-411",
-                    "ioValues": [
-                        {
-                            "name": "number or geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Code",
-                    "x": 0.4583,
-                    "y": 0.337,
-                    "uniqueID": "id-412",
-                    "ioValues": [
-                        {
-                            "name": "input",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "labelColor",
-                            "ioValue": "#3A2F28",
-                            "currentEquation": "#3A2F28"
-                        },
-                        {
-                            "name": "fontSize",
-                            "ioValue": 34
-                        },
-                        {
-                            "name": "decimals",
-                            "ioValue": 1
-                        }
-                    ],
-                    "interpreterVersion": 1,
-                    "code": "type Vec3 = [number, number, number];\n\ntype LabelPayload = {\n  type: \"Label\";\n  fontSize: number;\n  line: {\n    start: Vec3;\n    end: Vec3;\n    color: string;\n    linewidth: number;\n  };\n  endSegments: {\n    start: { p1: Vec3; p2: Vec3 };\n    end: { p1: Vec3; p2: Vec3 };\n    color: string;\n    linewidth: number;\n  };\n  text: {\n    value: string;\n    color: string;\n    position: Vec3;\n    scale: Vec3;\n    font: string;\n    linewidth: number;\n  };\n  movement: { x: number; y: number; z: number };\n  rotation: { x: number; y: number; z: number };\n};\n\nfunction run(\n  input: Assembly,\n  labelColor: string = \"#2C241F\",\n  fontSize: number = 1,\n  decimals: number = 2\n) {\n  if (!input) {\n    throw new Error(\"Connect a geometry Assembly to the input.\");\n  }\n\n  const leaves = collectLeaves(input);\n  if (leaves.length === 0) {\n    throw new Error(\"Input assembly has no leaf geometry.\");\n  }\n\n  let minX = Number.POSITIVE_INFINITY;\n  let minY = Number.POSITIVE_INFINITY;\n  let minZ = Number.POSITIVE_INFINITY;\n  let maxX = Number.NEGATIVE_INFINITY;\n  let maxY = Number.NEGATIVE_INFINITY;\n  let maxZ = Number.NEGATIVE_INFINITY;\n\n  let all2D = true;\n  let foundBounds = false;\n\n  for (const leaf of leaves) {\n    const geom: any = (leaf as any).geometry;\n    const bbox = geom && geom.boundingBox;\n    const bounds = bbox && bbox.bounds;\n\n    if (!bounds || !Array.isArray(bounds) || bounds.length < 2) {\n      continue;\n    }\n\n    const b0: any[] = bounds[0];\n    const b1: any[] = bounds[1];\n    if (!Array.isArray(b0) || !Array.isArray(b1) || b0.length < 2 || b1.length < 2) {\n      continue;\n    }\n\n    const lx = Number(b0[0]);\n    const ly = Number(b0[1]);\n    const lz = Number(b0.length > 2 ? b0[2] : 0);\n\n    const ux = Number(b1[0]);\n    const uy = Number(b1[1]);\n    const uz = Number(b1.length > 2 ? b1[2] : 0);\n\n    minX = Math.min(minX, lx);\n    minY = Math.min(minY, ly);\n    minZ = Math.min(minZ, lz);\n\n    maxX = Math.max(maxX, ux);\n    maxY = Math.max(maxY, uy);\n    maxZ = Math.max(maxZ, uz);\n\n    const leafIs2D =\n      typeof (leaf as any).is2D === \"function\" ? (leaf as any).is2D() : b0.length < 3;\n    if (!leafIs2D) all2D = false;\n\n    foundBounds = true;\n  }\n\n  if (!foundBounds) {\n    throw new Error(\"Could not read bounding boxes from the input geometry.\");\n  }\n\n  const dx = Math.max(0, maxX - minX);\n  const dy = Math.max(0, maxY - minY);\n  const dz = Math.max(0, maxZ - minZ);\n\n  const span = Math.max(dx, dy, dz, 1e-6);\n  const margin = span * 0.08;\n\n  // Uniform text scale for all axis labels so font appears consistent.\n  const textScaleX = span * 0.12 * fontSize;\n  const textScaleY = span * 0.06 * fontSize;\n\n  const labels: LabelPayload[] = [];\n\n  // X dimension (offset below)\n  labels.push(\n    makeLabel(\n      \"X: \" + fmt(dx, decimals),\n      [minX, minY - margin, minZ],\n      [maxX, minY - margin, minZ],\n      labelColor,\n      fontSize,\n      textScaleX,\n      textScaleY\n    )\n  );\n\n  // Y dimension (offset left)\n  labels.push(\n    makeLabel(\n      \"Y: \" + fmt(dy, decimals),\n      [minX - margin, minY, minZ],\n      [minX - margin, maxY, minZ],\n      labelColor,\n      fontSize,\n      textScaleX,\n      textScaleY\n    )\n  );\n\n  // Z dimension only for non-2D input\n  if (!all2D) {\n    labels.push(\n      makeLabel(\n        \"Z: \" + fmt(dz, decimals),\n        [maxX + margin, maxY + margin, minZ],\n        [maxX + margin, maxY + margin, maxZ],\n        labelColor,\n        fontSize,\n        textScaleX,\n        textScaleY\n      )\n    );\n  }\n\n  // Preserve source geometry and metadata, then append generated labels.\n  const out: any = new Assembly(input as any);\n  const prev = Array.isArray(out.nonReplicadSerialized)\n    ? out.nonReplicadSerialized\n    : out.nonReplicadSerialized\n      ? [out.nonReplicadSerialized]\n      : [];\n  out.nonReplicadSerialized = prev.concat(labels);\n\n  return out;\n}\n\nfunction collectLeaves(node: Assembly): Assembly[] {\n  if ((node as any).isLeaf && (node as any).isLeaf()) {\n    return [node];\n  }\n  const children: any[] = Array.isArray((node as any).geometry)\n    ? ((node as any).geometry as any[])\n    : [];\n  const out: Assembly[] = [];\n  for (const child of children) {\n    out.push(...collectLeaves(child as Assembly));\n  }\n  return out;\n}\n\nfunction fmt(v: number, decimals: number): string {\n  const d = Math.max(0, Math.min(6, Math.floor(decimals)));\n  const p = Math.pow(10, d);\n  const rounded = Math.round(v * p) / p;\n  return String(rounded);\n}\n\nfunction makeLabel(\n  text: string,\n  start: Vec3,\n  end: Vec3,\n  color: string,\n  fontSize: number,\n  textScaleX: number,\n  textScaleY: number\n): LabelPayload {\n  const lineDir = normalize(sub(end, start));\n\n  const ref: Vec3 = Math.abs(lineDir[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];\n  const segDir = normalize(cross(lineDir, ref));\n\n  let perp: Vec3 = normalize([-lineDir[1], lineDir[0], 0]);\n  if (length(perp) < 1e-9) perp = [0, 1, 0];\n\n  const lineLength = Math.max(length(sub(end, start)), 1e-6);\n  const endSegmentLength = Math.max(lineLength * 0.05, lineLength * 0.02);\n\n  const startP1 = sub(start, mul(segDir, endSegmentLength / 2));\n  const startP2 = add(start, mul(segDir, endSegmentLength / 2));\n  const endP1 = sub(end, mul(segDir, endSegmentLength / 2));\n  const endP2 = add(end, mul(segDir, endSegmentLength / 2));\n\n  const mid = mul(add(start, end), 0.5);\n  const offset = mul(perp, 2.5);\n  const textPos = add(mid, offset);\n\n  return {\n    type: \"Label\",\n    fontSize,\n    line: {\n      start,\n      end,\n      color,\n      linewidth: 5\n    },\n    endSegments: {\n      start: { p1: startP1, p2: startP2 },\n      end: { p1: endP1, p2: endP2 },\n      color,\n      linewidth: 5\n    },\n    text: {\n      value: text,\n      color,\n      position: textPos,\n      scale: [textScaleX, textScaleY, 1],\n      font: \"Bold \" + String(fontSize) + \"px Arial\",\n      linewidth: fontSize * 0.4\n    },\n    movement: { x: 0, y: 0, z: 0 },\n    rotation: { x: 0, y: 0, z: 0 }\n  };\n}\n\nfunction add(a: Vec3, b: Vec3): Vec3 {\n  return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\n}\nfunction sub(a: Vec3, b: Vec3): Vec3 {\n  return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\n}\nfunction mul(a: Vec3, s: number): Vec3 {\n  return [a[0] * s, a[1] * s, a[2] * s];\n}\nfunction cross(a: Vec3, b: Vec3): Vec3 {\n  return [\n    a[1] * b[2] - a[2] * b[1],\n    a[2] * b[0] - a[0] * b[2],\n    a[0] * b[1] - a[1] * b[0]\n  ];\n}\nfunction length(a: Vec3): number {\n  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);\n}\nfunction normalize(a: Vec3): Vec3 {\n  const len = length(a);\n  if (len < 1e-12) return [0, 0, 0];\n  return [a[0] / len, a[1] / len, a[2] / len];\n}",
-                    "compiledCode": "\"use strict\";\nfunction run(input, labelColor = \"#2C241F\", fontSize = 1, decimals = 2) {\n    if (!input) {\n        throw new Error(\"Connect a geometry Assembly to the input.\");\n    }\n    const leaves = collectLeaves(input);\n    if (leaves.length === 0) {\n        throw new Error(\"Input assembly has no leaf geometry.\");\n    }\n    let minX = Number.POSITIVE_INFINITY;\n    let minY = Number.POSITIVE_INFINITY;\n    let minZ = Number.POSITIVE_INFINITY;\n    let maxX = Number.NEGATIVE_INFINITY;\n    let maxY = Number.NEGATIVE_INFINITY;\n    let maxZ = Number.NEGATIVE_INFINITY;\n    let all2D = true;\n    let foundBounds = false;\n    for (const leaf of leaves) {\n        const geom = leaf.geometry;\n        const bbox = geom && geom.boundingBox;\n        const bounds = bbox && bbox.bounds;\n        if (!bounds || !Array.isArray(bounds) || bounds.length < 2) {\n            continue;\n        }\n        const b0 = bounds[0];\n        const b1 = bounds[1];\n        if (!Array.isArray(b0) || !Array.isArray(b1) || b0.length < 2 || b1.length < 2) {\n            continue;\n        }\n        const lx = Number(b0[0]);\n        const ly = Number(b0[1]);\n        const lz = Number(b0.length > 2 ? b0[2] : 0);\n        const ux = Number(b1[0]);\n        const uy = Number(b1[1]);\n        const uz = Number(b1.length > 2 ? b1[2] : 0);\n        minX = Math.min(minX, lx);\n        minY = Math.min(minY, ly);\n        minZ = Math.min(minZ, lz);\n        maxX = Math.max(maxX, ux);\n        maxY = Math.max(maxY, uy);\n        maxZ = Math.max(maxZ, uz);\n        const leafIs2D = typeof leaf.is2D === \"function\" ? leaf.is2D() : b0.length < 3;\n        if (!leafIs2D)\n            all2D = false;\n        foundBounds = true;\n    }\n    if (!foundBounds) {\n        throw new Error(\"Could not read bounding boxes from the input geometry.\");\n    }\n    const dx = Math.max(0, maxX - minX);\n    const dy = Math.max(0, maxY - minY);\n    const dz = Math.max(0, maxZ - minZ);\n    const span = Math.max(dx, dy, dz, 1e-6);\n    const margin = span * 0.08;\n    // Uniform text scale for all axis labels so font appears consistent.\n    const textScaleX = span * 0.12 * fontSize;\n    const textScaleY = span * 0.06 * fontSize;\n    const labels = [];\n    // X dimension (offset below)\n    labels.push(makeLabel(\"X: \" + fmt(dx, decimals), [minX, minY - margin, minZ], [maxX, minY - margin, minZ], labelColor, fontSize, textScaleX, textScaleY));\n    // Y dimension (offset left)\n    labels.push(makeLabel(\"Y: \" + fmt(dy, decimals), [minX - margin, minY, minZ], [minX - margin, maxY, minZ], labelColor, fontSize, textScaleX, textScaleY));\n    // Z dimension only for non-2D input\n    if (!all2D) {\n        labels.push(makeLabel(\"Z: \" + fmt(dz, decimals), [maxX + margin, maxY + margin, minZ], [maxX + margin, maxY + margin, maxZ], labelColor, fontSize, textScaleX, textScaleY));\n    }\n    // Preserve source geometry and metadata, then append generated labels.\n    const out = new Assembly(input);\n    const prev = Array.isArray(out.nonReplicadSerialized)\n        ? out.nonReplicadSerialized\n        : out.nonReplicadSerialized\n            ? [out.nonReplicadSerialized]\n            : [];\n    out.nonReplicadSerialized = prev.concat(labels);\n    return out;\n}\nfunction collectLeaves(node) {\n    if (node.isLeaf && node.isLeaf()) {\n        return [node];\n    }\n    const children = Array.isArray(node.geometry)\n        ? node.geometry\n        : [];\n    const out = [];\n    for (const child of children) {\n        out.push(...collectLeaves(child));\n    }\n    return out;\n}\nfunction fmt(v, decimals) {\n    const d = Math.max(0, Math.min(6, Math.floor(decimals)));\n    const p = Math.pow(10, d);\n    const rounded = Math.round(v * p) / p;\n    return String(rounded);\n}\nfunction makeLabel(text, start, end, color, fontSize, textScaleX, textScaleY) {\n    const lineDir = normalize(sub(end, start));\n    const ref = Math.abs(lineDir[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];\n    const segDir = normalize(cross(lineDir, ref));\n    let perp = normalize([-lineDir[1], lineDir[0], 0]);\n    if (length(perp) < 1e-9)\n        perp = [0, 1, 0];\n    const lineLength = Math.max(length(sub(end, start)), 1e-6);\n    const endSegmentLength = Math.max(lineLength * 0.05, lineLength * 0.02);\n    const startP1 = sub(start, mul(segDir, endSegmentLength / 2));\n    const startP2 = add(start, mul(segDir, endSegmentLength / 2));\n    const endP1 = sub(end, mul(segDir, endSegmentLength / 2));\n    const endP2 = add(end, mul(segDir, endSegmentLength / 2));\n    const mid = mul(add(start, end), 0.5);\n    const offset = mul(perp, 2.5);\n    const textPos = add(mid, offset);\n    return {\n        type: \"Label\",\n        fontSize,\n        line: {\n            start,\n            end,\n            color,\n            linewidth: 5\n        },\n        endSegments: {\n            start: { p1: startP1, p2: startP2 },\n            end: { p1: endP1, p2: endP2 },\n            color,\n            linewidth: 5\n        },\n        text: {\n            value: text,\n            color,\n            position: textPos,\n            scale: [textScaleX, textScaleY, 1],\n            font: \"Bold \" + String(fontSize) + \"px Arial\",\n            linewidth: fontSize * 0.4\n        },\n        movement: { x: 0, y: 0, z: 0 },\n        rotation: { x: 0, y: 0, z: 0 }\n    };\n}\nfunction add(a, b) {\n    return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\n}\nfunction sub(a, b) {\n    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\n}\nfunction mul(a, s) {\n    return [a[0] * s, a[1] * s, a[2] * s];\n}\nfunction cross(a, b) {\n    return [\n        a[1] * b[2] - a[2] * b[1],\n        a[2] * b[0] - a[0] * b[2],\n        a[0] * b[1] - a[1] * b[0]\n    ];\n}\nfunction length(a) {\n    return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);\n}\nfunction normalize(a) {\n    const len = length(a);\n    if (len < 1e-12)\n        return [0, 0, 0];\n    return [a[0] / len, a[1] / len, a[2] / len];\n}\n"
-                },
-                {
-                    "atomType": "Circle",
-                    "x": 0.1422,
-                    "y": 0.8524,
-                    "uniqueID": "id-413",
-                    "ioValues": [
-                        {
-                            "name": "diameter",
-                            "ioValue": 10
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Extrude",
-                    "x": 0.2804,
-                    "y": 0.844,
-                    "uniqueID": "id-414",
-                    "ioValues": [
-                        {
-                            "name": "geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "height",
-                            "ioValue": 50
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Move",
-                    "x": 0.3697,
-                    "y": 0.7131,
-                    "uniqueID": "id-415",
-                    "ioValues": [
-                        {
-                            "name": "geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "xDist",
-                            "ioValue": 0
-                        },
-                        {
-                            "name": "yDist",
-                            "ioValue": 0
-                        },
-                        {
-                            "name": "zDist",
-                            "ioValue": 10
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Rotate",
-                    "x": 0.5761,
-                    "y": 0.6992,
-                    "uniqueID": "id-416",
-                    "ioValues": [
-                        {
-                            "name": "geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "x-axis degrees",
-                            "ioValue": 10
-                        },
-                        {
-                            "name": "y-axis degrees",
-                            "ioValue": 30
-                        },
-                        {
-                            "name": "z-axis degrees",
-                            "ioValue": 0
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Input",
-                    "x": 0.0165,
-                    "y": 0.1,
-                    "uniqueID": "id-417",
-                    "name": "Shape",
-                    "type": "geometry",
-                    "options": []
-                },
-                {
-                    "atomType": "Input",
-                    "x": 0.0165,
-                    "y": 0.16,
-                    "uniqueID": "id-418",
-                    "name": "Font_Size",
-                    "options": []
-                },
-                {
-                    "atomType": "Input",
-                    "x": 0.0165,
-                    "y": 0.22,
-                    "uniqueID": "id-419",
-                    "name": "Decimals",
-                    "options": []
-                }
-            ],
-            "allConnectors": [
-                {
-                    "ap2Name": "number or geometry",
-                    "ap1ID": "id-412",
-                    "ap2ID": "id-411"
-                },
-                {
-                    "ap2Name": "geometry",
-                    "ap1ID": "id-413",
-                    "ap2ID": "id-414"
-                },
-                {
-                    "ap2Name": "geometry",
-                    "ap1ID": "id-414",
-                    "ap2ID": "id-415"
-                },
-                {
-                    "ap2Name": "geometry",
-                    "ap1ID": "id-415",
-                    "ap2ID": "id-416"
-                },
-                {
-                    "ap2Name": "input",
-                    "ap1ID": "id-417",
-                    "ap2ID": "id-412"
-                },
-                {
-                    "ap2Name": "fontSize",
-                    "ap1ID": "id-418",
-                    "ap2ID": "id-412"
-                },
-                {
-                    "ap2Name": "decimals",
-                    "ap1ID": "id-419",
-                    "ap2ID": "id-412"
-                }
-            ],
-            "parentRepo": {
-                "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.abundance?sanitize=true",
-                "dateCreated": "2026-07-15T16:37:50Z",
-                "dateModified": "2026-07-15T17:13:03Z",
-                "description": "Adds labels to show an input geometrie's bounding Box",
-                "forks": 0,
-                "githubMoleculesUsed": [],
-                "html_url": "https://github.com/BarbourSmith/Label_Bounding_Box",
-                "lastFoundGit": "2026-12-10T02:23:39.015Z",
-                "likes": 0,
-                "owner": "BarbourSmith",
-                "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.png?sanitize=true",
-                "privateRepo": false,
-                "pullRequests": [],
-                "ranking": 3,
-                "readme": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/README.md?sanitize=true",
-                "searchField": "label_bounding_box barboursmith adds labels to show an input geometrie's bounding box ",
-                "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.svg?sanitize=true",
-                "topMoleculeID": "",
-                "topics": [],
-                "userRanking": 0,
-                "userSetAsThumbnail": false,
-                "yyyy": 2026,
-                "repoName": "Label_Bounding_Box",
-                "isLocal": false
+          "name": "y length",
+          "ioValue": 50
+        }
+      ]
+    },
+    {
+      "atomType": "Difference",
+      "x": 0.2318,
+      "y": 0.6287,
+      "uniqueID": "id-403",
+      "ioValues": [
+        {
+          "name": "retain",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "remove",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.1598,
+      "y": 0.6798,
+      "uniqueID": "id-404",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 12.5
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0165,
+      "y": 0.1,
+      "uniqueID": "id-405",
+      "type": "number",
+      "options": []
+    },
+    {
+      "atomType": "Equation",
+      "x": 0.1872,
+      "y": 0.0649,
+      "uniqueID": "id-406",
+      "name": "x + y",
+      "ioValues": [
+        {
+          "name": "x",
+          "ioValue": 101
+        },
+        {
+          "name": "y",
+          "ioValue": 10
+        }
+      ],
+      "currentEquation": "x + y"
+    },
+    {
+      "atomType": "Equation",
+      "x": 0.1581,
+      "y": 0.3521,
+      "uniqueID": "id-407",
+      "name": "x / y",
+      "ioValues": [
+        {
+          "name": "x",
+          "ioValue": 101
+        },
+        {
+          "name": "y",
+          "ioValue": -2
+        }
+      ],
+      "currentEquation": "x / y"
+    },
+    {
+      "atomType": "Difference",
+      "x": 0.3456,
+      "y": 0.7191,
+      "uniqueID": "id-408",
+      "ioValues": [
+        {
+          "name": "retain",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "remove",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Fusion",
+      "x": 0.7144,
+      "y": 0.3043,
+      "uniqueID": "id-409",
+      "ioValues": [
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "unionType": "Fusion"
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.2104,
+      "y": 0.5138,
+      "uniqueID": "id-410",
+      "name": "Label_Bounding_Box",
+      "ioValues": [
+        {
+          "name": "Shape",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Font_Size",
+          "ioValue": 34
+        },
+        {
+          "name": "Decimals",
+          "ioValue": 1
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-411",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Code",
+          "x": 0.4583,
+          "y": 0.337,
+          "uniqueID": "id-412",
+          "ioValues": [
+            {
+              "name": "input",
+              "ioValue": "__GEOMETRY_INPUT__"
             },
-            "lastReloadedFromGithubAt": 1796892335115,
-            "unitsKey": "Unitless",
-            "fileTypeVersion": 1,
-            "scaleToProjectUnits": true
-        },
-        {
-            "atomType": "GitHubMolecule",
-            "x": 0.2564,
-            "y": 0.7489,
-            "uniqueID": "id-534",
-            "name": "Scale",
-            "ioValues": [
-                {
-                    "name": "Geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Scale Factor",
-                    "ioValue": 0.8
-                }
-            ],
-            "topLevel": false,
-            "allAtoms": [
-                {
-                    "atomType": "Output",
-                    "x": 0.98,
-                    "y": 0.5,
-                    "uniqueID": "id-524",
-                    "ioValues": [
-                        {
-                            "name": "number or geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Input",
-                    "x": 0.0165,
-                    "y": 0.1,
-                    "uniqueID": "id-525",
-                    "name": "Geometry",
-                    "type": "geometry",
-                    "options": []
-                },
-                {
-                    "atomType": "Input",
-                    "x": 0.0165,
-                    "y": 0.16,
-                    "uniqueID": "id-526",
-                    "name": "Scale Factor",
-                    "type": "number",
-                    "options": []
-                },
-                {
-                    "atomType": "Code",
-                    "x": 0.5359,
-                    "y": 0.6739,
-                    "uniqueID": "id-527",
-                    "ioValues": [
-                        {
-                            "name": "inputShape",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "scaleFactor",
-                            "ioValue": 0.8
-                        }
-                    ],
-                    "interpreterVersion": 0,
-                    "code": " \n      //Inputs:[inputShape, scaleFactor]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n      \n      //Takes the address and gets the shape from the library\n      let importedShape = library[inputShape]\n\n      let scaledShape = await Scale(inputShape, scaleFactor);\n      \n      \n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [scaledShape],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n      \n      return shape1\n      \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
-                },
-                {
-                    "atomType": "Circle",
-                    "x": 0.2832,
-                    "y": 0.2764,
-                    "uniqueID": "id-528",
-                    "ioValues": [
-                        {
-                            "name": "diameter",
-                            "ioValue": 10
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Extrude",
-                    "x": 0.4154,
-                    "y": 0.2547,
-                    "uniqueID": "id-529",
-                    "ioValues": [
-                        {
-                            "name": "geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "height",
-                            "ioValue": 10
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Code",
-                    "x": 0.5148,
-                    "y": 0.4534,
-                    "uniqueID": "id-530",
-                    "ioValues": [
-                        {
-                            "name": "inputShape",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "scaleFactor",
-                            "ioValue": 3
-                        }
-                    ],
-                    "interpreterVersion": 0,
-                    "code": " \n      //Inputs:[inputShape, scaleFactor]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n      \n      //Takes the address and gets the shape from the library\n      let importedShape = library[inputShape]\n\n      let scaledShape = await Scale(inputShape, scaleFactor);\n      \n      \n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [scaledShape],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n      \n      return shape1\n      \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
-                },
-                {
-                    "atomType": "Assembly",
-                    "x": 0.7304,
-                    "y": 0.3727,
-                    "uniqueID": "id-531",
-                    "ioValues": [
-                        {
-                            "name": "makeDisjoint",
-                            "ioValue": true
-                        },
-                        {
-                            "name": "Shape 1",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "Shape 2",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Move",
-                    "x": 0.6263,
-                    "y": 0.2733,
-                    "uniqueID": "id-532",
-                    "ioValues": [
-                        {
-                            "name": "geometry",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                            "name": "xDist",
-                            "ioValue": 0
-                        },
-                        {
-                            "name": "yDist",
-                            "ioValue": 30
-                        },
-                        {
-                            "name": "zDist",
-                            "ioValue": 0
-                        }
-                    ]
-                },
-                {
-                    "atomType": "Readme",
-                    "x": 0.8176,
-                    "y": 0.2981,
-                    "uniqueID": "id-533",
-                    "name": "README",
-                    "ioValues": [
-                        {
-                            "name": "value",
-                            "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                    ],
-                    "readMeText": "Readme text here",
-                    "global": true
-                }
-            ],
-            "allConnectors": [
-                {
-                    "ap2Name": "inputShape",
-                    "ap1ID": "id-525",
-                    "ap2ID": "id-527"
-                },
-                {
-                    "ap2Name": "scaleFactor",
-                    "ap1ID": "id-526",
-                    "ap2ID": "id-527"
-                },
-                {
-                    "ap2Name": "number or geometry",
-                    "ap1ID": "id-527",
-                    "ap2ID": "id-524"
-                },
-                {
-                    "ap2Name": "geometry",
-                    "ap1ID": "id-528",
-                    "ap2ID": "id-529"
-                },
-                {
-                    "ap2Name": "inputShape",
-                    "ap1ID": "id-529",
-                    "ap2ID": "id-530"
-                },
-                {
-                    "ap2Name": "geometry",
-                    "ap1ID": "id-529",
-                    "ap2ID": "id-532"
-                },
-                {
-                    "ap2Name": "Shape 1",
-                    "ap1ID": "id-530",
-                    "ap2ID": "id-531"
-                },
-                {
-                    "ap2Name": "Shape 2",
-                    "ap1ID": "id-532",
-                    "ap2ID": "id-531"
-                }
-            ],
-            "parentRepo": {
-                "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.abundance?sanitize=true",
-                "dateCreated": "2025-06-26T17:06:11Z",
-                "dateModified": "2026-08-11T01:08:13Z",
-                "description": "Scales the input 2D or 3D geometry by the scale factor",
-                "forks": 1,
-                "githubMoleculesUsed": [],
-                "html_url": "https://github.com/BarbourSmith/Scale",
-                "lastFoundGit": "2026-12-10T18:23:39.077Z",
-                "likes": 0,
-                "owner": "BarbourSmith",
-                "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.png?sanitize=true",
-                "privateRepo": false,
-                "pullRequests": [],
-                "ranking": 3,
-                "readme": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/README.md?sanitize=true",
-                "searchField": "scale barboursmith scales the input 2d or 3d geometry by the scale factor ",
-                "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.svg?sanitize=true",
-                "topMoleculeID": "",
-                "topics": [],
-                "userRanking": 0.2,
-                "userSetAsThumbnail": false,
-                "yyyy": 2025,
-                "repoName": "Scale",
-                "isLocal": false
+            {
+              "name": "labelColor",
+              "ioValue": "#3A2F28",
+              "currentEquation": "#3A2F28"
             },
-            "lastReloadedFromGithubAt": 1796929439604,
-            "unitsKey": "Unitless",
-            "fileTypeVersion": 1,
-            "scaleToProjectUnits": true
+            {
+              "name": "fontSize",
+              "ioValue": 34
+            },
+            {
+              "name": "decimals",
+              "ioValue": 1
+            }
+          ],
+          "interpreterVersion": 1,
+          "code": "type Vec3 = [number, number, number];\n\ntype LabelPayload = {\n  type: \"Label\";\n  fontSize: number;\n  line: {\n    start: Vec3;\n    end: Vec3;\n    color: string;\n    linewidth: number;\n  };\n  endSegments: {\n    start: { p1: Vec3; p2: Vec3 };\n    end: { p1: Vec3; p2: Vec3 };\n    color: string;\n    linewidth: number;\n  };\n  text: {\n    value: string;\n    color: string;\n    position: Vec3;\n    scale: Vec3;\n    font: string;\n    linewidth: number;\n  };\n  movement: { x: number; y: number; z: number };\n  rotation: { x: number; y: number; z: number };\n};\n\nfunction run(\n  input: Assembly,\n  labelColor: string = \"#2C241F\",\n  fontSize: number = 1,\n  decimals: number = 2\n) {\n  if (!input) {\n    throw new Error(\"Connect a geometry Assembly to the input.\");\n  }\n\n  const leaves = collectLeaves(input);\n  if (leaves.length === 0) {\n    throw new Error(\"Input assembly has no leaf geometry.\");\n  }\n\n  let minX = Number.POSITIVE_INFINITY;\n  let minY = Number.POSITIVE_INFINITY;\n  let minZ = Number.POSITIVE_INFINITY;\n  let maxX = Number.NEGATIVE_INFINITY;\n  let maxY = Number.NEGATIVE_INFINITY;\n  let maxZ = Number.NEGATIVE_INFINITY;\n\n  let all2D = true;\n  let foundBounds = false;\n\n  for (const leaf of leaves) {\n    const geom: any = (leaf as any).geometry;\n    const bbox = geom && geom.boundingBox;\n    const bounds = bbox && bbox.bounds;\n\n    if (!bounds || !Array.isArray(bounds) || bounds.length < 2) {\n      continue;\n    }\n\n    const b0: any[] = bounds[0];\n    const b1: any[] = bounds[1];\n    if (!Array.isArray(b0) || !Array.isArray(b1) || b0.length < 2 || b1.length < 2) {\n      continue;\n    }\n\n    const lx = Number(b0[0]);\n    const ly = Number(b0[1]);\n    const lz = Number(b0.length > 2 ? b0[2] : 0);\n\n    const ux = Number(b1[0]);\n    const uy = Number(b1[1]);\n    const uz = Number(b1.length > 2 ? b1[2] : 0);\n\n    minX = Math.min(minX, lx);\n    minY = Math.min(minY, ly);\n    minZ = Math.min(minZ, lz);\n\n    maxX = Math.max(maxX, ux);\n    maxY = Math.max(maxY, uy);\n    maxZ = Math.max(maxZ, uz);\n\n    const leafIs2D =\n      typeof (leaf as any).is2D === \"function\" ? (leaf as any).is2D() : b0.length < 3;\n    if (!leafIs2D) all2D = false;\n\n    foundBounds = true;\n  }\n\n  if (!foundBounds) {\n    throw new Error(\"Could not read bounding boxes from the input geometry.\");\n  }\n\n  const dx = Math.max(0, maxX - minX);\n  const dy = Math.max(0, maxY - minY);\n  const dz = Math.max(0, maxZ - minZ);\n\n  const span = Math.max(dx, dy, dz, 1e-6);\n  const margin = span * 0.08;\n\n  // Uniform text scale for all axis labels so font appears consistent.\n  const textScaleX = span * 0.12 * fontSize;\n  const textScaleY = span * 0.06 * fontSize;\n\n  const labels: LabelPayload[] = [];\n\n  // X dimension (offset below)\n  labels.push(\n    makeLabel(\n      \"X: \" + fmt(dx, decimals),\n      [minX, minY - margin, minZ],\n      [maxX, minY - margin, minZ],\n      labelColor,\n      fontSize,\n      textScaleX,\n      textScaleY\n    )\n  );\n\n  // Y dimension (offset left)\n  labels.push(\n    makeLabel(\n      \"Y: \" + fmt(dy, decimals),\n      [minX - margin, minY, minZ],\n      [minX - margin, maxY, minZ],\n      labelColor,\n      fontSize,\n      textScaleX,\n      textScaleY\n    )\n  );\n\n  // Z dimension only for non-2D input\n  if (!all2D) {\n    labels.push(\n      makeLabel(\n        \"Z: \" + fmt(dz, decimals),\n        [maxX + margin, maxY + margin, minZ],\n        [maxX + margin, maxY + margin, maxZ],\n        labelColor,\n        fontSize,\n        textScaleX,\n        textScaleY\n      )\n    );\n  }\n\n  // Preserve source geometry and metadata, then append generated labels.\n  const out: any = new Assembly(input as any);\n  const prev = Array.isArray(out.nonReplicadSerialized)\n    ? out.nonReplicadSerialized\n    : out.nonReplicadSerialized\n      ? [out.nonReplicadSerialized]\n      : [];\n  out.nonReplicadSerialized = prev.concat(labels);\n\n  return out;\n}\n\nfunction collectLeaves(node: Assembly): Assembly[] {\n  if ((node as any).isLeaf && (node as any).isLeaf()) {\n    return [node];\n  }\n  const children: any[] = Array.isArray((node as any).geometry)\n    ? ((node as any).geometry as any[])\n    : [];\n  const out: Assembly[] = [];\n  for (const child of children) {\n    out.push(...collectLeaves(child as Assembly));\n  }\n  return out;\n}\n\nfunction fmt(v: number, decimals: number): string {\n  const d = Math.max(0, Math.min(6, Math.floor(decimals)));\n  const p = Math.pow(10, d);\n  const rounded = Math.round(v * p) / p;\n  return String(rounded);\n}\n\nfunction makeLabel(\n  text: string,\n  start: Vec3,\n  end: Vec3,\n  color: string,\n  fontSize: number,\n  textScaleX: number,\n  textScaleY: number\n): LabelPayload {\n  const lineDir = normalize(sub(end, start));\n\n  const ref: Vec3 = Math.abs(lineDir[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];\n  const segDir = normalize(cross(lineDir, ref));\n\n  let perp: Vec3 = normalize([-lineDir[1], lineDir[0], 0]);\n  if (length(perp) < 1e-9) perp = [0, 1, 0];\n\n  const lineLength = Math.max(length(sub(end, start)), 1e-6);\n  const endSegmentLength = Math.max(lineLength * 0.05, lineLength * 0.02);\n\n  const startP1 = sub(start, mul(segDir, endSegmentLength / 2));\n  const startP2 = add(start, mul(segDir, endSegmentLength / 2));\n  const endP1 = sub(end, mul(segDir, endSegmentLength / 2));\n  const endP2 = add(end, mul(segDir, endSegmentLength / 2));\n\n  const mid = mul(add(start, end), 0.5);\n  const offset = mul(perp, 2.5);\n  const textPos = add(mid, offset);\n\n  return {\n    type: \"Label\",\n    fontSize,\n    line: {\n      start,\n      end,\n      color,\n      linewidth: 5\n    },\n    endSegments: {\n      start: { p1: startP1, p2: startP2 },\n      end: { p1: endP1, p2: endP2 },\n      color,\n      linewidth: 5\n    },\n    text: {\n      value: text,\n      color,\n      position: textPos,\n      scale: [textScaleX, textScaleY, 1],\n      font: \"Bold \" + String(fontSize) + \"px Arial\",\n      linewidth: fontSize * 0.4\n    },\n    movement: { x: 0, y: 0, z: 0 },\n    rotation: { x: 0, y: 0, z: 0 }\n  };\n}\n\nfunction add(a: Vec3, b: Vec3): Vec3 {\n  return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\n}\nfunction sub(a: Vec3, b: Vec3): Vec3 {\n  return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\n}\nfunction mul(a: Vec3, s: number): Vec3 {\n  return [a[0] * s, a[1] * s, a[2] * s];\n}\nfunction cross(a: Vec3, b: Vec3): Vec3 {\n  return [\n    a[1] * b[2] - a[2] * b[1],\n    a[2] * b[0] - a[0] * b[2],\n    a[0] * b[1] - a[1] * b[0]\n  ];\n}\nfunction length(a: Vec3): number {\n  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);\n}\nfunction normalize(a: Vec3): Vec3 {\n  const len = length(a);\n  if (len < 1e-12) return [0, 0, 0];\n  return [a[0] / len, a[1] / len, a[2] / len];\n}",
+          "compiledCode": "\"use strict\";\nfunction run(input, labelColor = \"#2C241F\", fontSize = 1, decimals = 2) {\n    if (!input) {\n        throw new Error(\"Connect a geometry Assembly to the input.\");\n    }\n    const leaves = collectLeaves(input);\n    if (leaves.length === 0) {\n        throw new Error(\"Input assembly has no leaf geometry.\");\n    }\n    let minX = Number.POSITIVE_INFINITY;\n    let minY = Number.POSITIVE_INFINITY;\n    let minZ = Number.POSITIVE_INFINITY;\n    let maxX = Number.NEGATIVE_INFINITY;\n    let maxY = Number.NEGATIVE_INFINITY;\n    let maxZ = Number.NEGATIVE_INFINITY;\n    let all2D = true;\n    let foundBounds = false;\n    for (const leaf of leaves) {\n        const geom = leaf.geometry;\n        const bbox = geom && geom.boundingBox;\n        const bounds = bbox && bbox.bounds;\n        if (!bounds || !Array.isArray(bounds) || bounds.length < 2) {\n            continue;\n        }\n        const b0 = bounds[0];\n        const b1 = bounds[1];\n        if (!Array.isArray(b0) || !Array.isArray(b1) || b0.length < 2 || b1.length < 2) {\n            continue;\n        }\n        const lx = Number(b0[0]);\n        const ly = Number(b0[1]);\n        const lz = Number(b0.length > 2 ? b0[2] : 0);\n        const ux = Number(b1[0]);\n        const uy = Number(b1[1]);\n        const uz = Number(b1.length > 2 ? b1[2] : 0);\n        minX = Math.min(minX, lx);\n        minY = Math.min(minY, ly);\n        minZ = Math.min(minZ, lz);\n        maxX = Math.max(maxX, ux);\n        maxY = Math.max(maxY, uy);\n        maxZ = Math.max(maxZ, uz);\n        const leafIs2D = typeof leaf.is2D === \"function\" ? leaf.is2D() : b0.length < 3;\n        if (!leafIs2D)\n            all2D = false;\n        foundBounds = true;\n    }\n    if (!foundBounds) {\n        throw new Error(\"Could not read bounding boxes from the input geometry.\");\n    }\n    const dx = Math.max(0, maxX - minX);\n    const dy = Math.max(0, maxY - minY);\n    const dz = Math.max(0, maxZ - minZ);\n    const span = Math.max(dx, dy, dz, 1e-6);\n    const margin = span * 0.08;\n    // Uniform text scale for all axis labels so font appears consistent.\n    const textScaleX = span * 0.12 * fontSize;\n    const textScaleY = span * 0.06 * fontSize;\n    const labels = [];\n    // X dimension (offset below)\n    labels.push(makeLabel(\"X: \" + fmt(dx, decimals), [minX, minY - margin, minZ], [maxX, minY - margin, minZ], labelColor, fontSize, textScaleX, textScaleY));\n    // Y dimension (offset left)\n    labels.push(makeLabel(\"Y: \" + fmt(dy, decimals), [minX - margin, minY, minZ], [minX - margin, maxY, minZ], labelColor, fontSize, textScaleX, textScaleY));\n    // Z dimension only for non-2D input\n    if (!all2D) {\n        labels.push(makeLabel(\"Z: \" + fmt(dz, decimals), [maxX + margin, maxY + margin, minZ], [maxX + margin, maxY + margin, maxZ], labelColor, fontSize, textScaleX, textScaleY));\n    }\n    // Preserve source geometry and metadata, then append generated labels.\n    const out = new Assembly(input);\n    const prev = Array.isArray(out.nonReplicadSerialized)\n        ? out.nonReplicadSerialized\n        : out.nonReplicadSerialized\n            ? [out.nonReplicadSerialized]\n            : [];\n    out.nonReplicadSerialized = prev.concat(labels);\n    return out;\n}\nfunction collectLeaves(node) {\n    if (node.isLeaf && node.isLeaf()) {\n        return [node];\n    }\n    const children = Array.isArray(node.geometry)\n        ? node.geometry\n        : [];\n    const out = [];\n    for (const child of children) {\n        out.push(...collectLeaves(child));\n    }\n    return out;\n}\nfunction fmt(v, decimals) {\n    const d = Math.max(0, Math.min(6, Math.floor(decimals)));\n    const p = Math.pow(10, d);\n    const rounded = Math.round(v * p) / p;\n    return String(rounded);\n}\nfunction makeLabel(text, start, end, color, fontSize, textScaleX, textScaleY) {\n    const lineDir = normalize(sub(end, start));\n    const ref = Math.abs(lineDir[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];\n    const segDir = normalize(cross(lineDir, ref));\n    let perp = normalize([-lineDir[1], lineDir[0], 0]);\n    if (length(perp) < 1e-9)\n        perp = [0, 1, 0];\n    const lineLength = Math.max(length(sub(end, start)), 1e-6);\n    const endSegmentLength = Math.max(lineLength * 0.05, lineLength * 0.02);\n    const startP1 = sub(start, mul(segDir, endSegmentLength / 2));\n    const startP2 = add(start, mul(segDir, endSegmentLength / 2));\n    const endP1 = sub(end, mul(segDir, endSegmentLength / 2));\n    const endP2 = add(end, mul(segDir, endSegmentLength / 2));\n    const mid = mul(add(start, end), 0.5);\n    const offset = mul(perp, 2.5);\n    const textPos = add(mid, offset);\n    return {\n        type: \"Label\",\n        fontSize,\n        line: {\n            start,\n            end,\n            color,\n            linewidth: 5\n        },\n        endSegments: {\n            start: { p1: startP1, p2: startP2 },\n            end: { p1: endP1, p2: endP2 },\n            color,\n            linewidth: 5\n        },\n        text: {\n            value: text,\n            color,\n            position: textPos,\n            scale: [textScaleX, textScaleY, 1],\n            font: \"Bold \" + String(fontSize) + \"px Arial\",\n            linewidth: fontSize * 0.4\n        },\n        movement: { x: 0, y: 0, z: 0 },\n        rotation: { x: 0, y: 0, z: 0 }\n    };\n}\nfunction add(a, b) {\n    return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\n}\nfunction sub(a, b) {\n    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\n}\nfunction mul(a, s) {\n    return [a[0] * s, a[1] * s, a[2] * s];\n}\nfunction cross(a, b) {\n    return [\n        a[1] * b[2] - a[2] * b[1],\n        a[2] * b[0] - a[0] * b[2],\n        a[0] * b[1] - a[1] * b[0]\n    ];\n}\nfunction length(a) {\n    return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);\n}\nfunction normalize(a) {\n    const len = length(a);\n    if (len < 1e-12)\n        return [0, 0, 0];\n    return [a[0] / len, a[1] / len, a[2] / len];\n}\n"
         },
         {
-            "atomType": "Input",
-            "x": 0.0165,
-            "y": 0.16,
-            "uniqueID": "id-565",
-            "name": "Name",
-            "type": "string",
-            "options": []
+          "atomType": "Circle",
+          "x": 0.1422,
+          "y": 0.8524,
+          "uniqueID": "id-413",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 10
+            }
+          ]
         },
         {
-            "atomType": "Assembly",
-            "x": 0.4288,
-            "y": 0.4596,
-            "uniqueID": "id-568",
-            "ioValues": [
-                {
-                    "name": "makeDisjoint",
-                    "ioValue": true
-                },
-                {
-                    "name": "Shape 1",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Shape2",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Shape3",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "atomType": "Extrude",
+          "x": 0.2804,
+          "y": 0.844,
+          "uniqueID": "id-414",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 50
+            }
+          ]
         },
         {
-            "atomType": "Extrude",
-            "x": 0.554,
-            "y": 0.5128,
-            "uniqueID": "id-574",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "height",
-                    "ioValue": 5
-                }
-            ]
+          "atomType": "Move",
+          "x": 0.3697,
+          "y": 0.7131,
+          "uniqueID": "id-415",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.5761,
+          "y": 0.6992,
+          "uniqueID": "id-416",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 10
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 30
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.1,
+          "uniqueID": "id-417",
+          "name": "Shape",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.16,
+          "uniqueID": "id-418",
+          "name": "Font_Size",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.22,
+          "uniqueID": "id-419",
+          "name": "Decimals",
+          "options": []
         }
-    ],
-    "allConnectors": [
+      ],
+      "allConnectors": [
         {
-            "ap2Name": "Shape 1",
-            "ap1ID": "id-298",
-            "ap2ID": "id-409"
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-412",
+          "ap2ID": "id-411"
         },
         {
-            "ap2Name": "remove",
-            "ap1ID": "id-392",
-            "ap2ID": "id-395"
+          "ap2Name": "geometry",
+          "ap1ID": "id-413",
+          "ap2ID": "id-414"
         },
         {
-            "ap2Name": "geometry",
-            "ap1ID": "id-393",
-            "ap2ID": "id-396"
+          "ap2Name": "geometry",
+          "ap1ID": "id-414",
+          "ap2ID": "id-415"
         },
         {
-            "ap2Name": "Shape",
-            "ap1ID": "id-393",
-            "ap2ID": "id-410"
+          "ap2Name": "geometry",
+          "ap1ID": "id-415",
+          "ap2ID": "id-416"
         },
         {
-            "ap2Name": "retain",
-            "ap1ID": "id-394",
-            "ap2ID": "id-395"
+          "ap2Name": "input",
+          "ap1ID": "id-417",
+          "ap2ID": "id-412"
         },
         {
-            "ap2Name": "geometry",
-            "ap1ID": "id-395",
-            "ap2ID": "id-298"
+          "ap2Name": "fontSize",
+          "ap1ID": "id-418",
+          "ap2ID": "id-412"
         },
         {
-            "ap2Name": "Shape 1",
-            "ap1ID": "id-396",
-            "ap2ID": "id-568"
-        },
-        {
-            "ap2Name": "retain",
-            "ap1ID": "id-397",
-            "ap2ID": "id-400"
-        },
-        {
-            "ap2Name": "geometry",
-            "ap1ID": "id-398",
-            "ap2ID": "id-399"
-        },
-        {
-            "ap2Name": "remove",
-            "ap1ID": "id-399",
-            "ap2ID": "id-400"
-        },
-        {
-            "ap2Name": "Shape2",
-            "ap1ID": "id-400",
-            "ap2ID": "id-568"
-        },
-        {
-            "ap2Name": "retain",
-            "ap1ID": "id-401",
-            "ap2ID": "id-403"
-        },
-        {
-            "ap2Name": "geometry",
-            "ap1ID": "id-402",
-            "ap2ID": "id-404"
-        },
-        {
-            "ap2Name": "retain",
-            "ap1ID": "id-403",
-            "ap2ID": "id-408"
-        },
-        {
-            "ap2Name": "Geometry",
-            "ap1ID": "id-403",
-            "ap2ID": "id-534"
-        },
-        {
-            "ap2Name": "remove",
-            "ap1ID": "id-404",
-            "ap2ID": "id-403"
-        },
-        {
-            "ap2Name": "x length",
-            "ap1ID": "id-405",
-            "ap2ID": "id-392"
-        },
-        {
-            "ap2Name": "x",
-            "ap1ID": "id-405",
-            "ap2ID": "id-406"
-        },
-        {
-            "ap2Name": "x",
-            "ap1ID": "id-405",
-            "ap2ID": "id-407"
-        },
-        {
-            "ap2Name": "x length",
-            "ap1ID": "id-406",
-            "ap2ID": "id-394"
-        },
-        {
-            "ap2Name": "xDist",
-            "ap1ID": "id-407",
-            "ap2ID": "id-396"
-        },
-        {
-            "ap2Name": "xDist",
-            "ap1ID": "id-407",
-            "ap2ID": "id-397"
-        },
-        {
-            "ap2Name": "geometry",
-            "ap1ID": "id-408",
-            "ap2ID": "id-397"
-        },
-        {
-            "ap2Name": "number or geometry",
-            "ap1ID": "id-409",
-            "ap2ID": "id-1"
-        },
-        {
-            "ap2Name": "geometry",
-            "ap1ID": "id-409",
-            "ap2ID": "id-380"
-        },
-        {
-            "ap2Name": "remove",
-            "ap1ID": "id-534",
-            "ap2ID": "id-408"
-        },
-        {
-            "ap2Name": "Text",
-            "ap1ID": "id-565",
-            "ap2ID": "id-393"
-        },
-        {
-            "ap2Name": "geometry",
-            "ap1ID": "id-568",
-            "ap2ID": "id-574"
-        },
-        {
-            "ap2Name": "Shape2",
-            "ap1ID": "id-574",
-            "ap2ID": "id-409"
+          "ap2Name": "decimals",
+          "ap1ID": "id-419",
+          "ap2ID": "id-412"
         }
-    ],
-    "unitsKey": "MM",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.abundance?sanitize=true",
+        "dateCreated": "2026-07-15T16:37:50Z",
+        "dateModified": "2026-07-15T17:13:03Z",
+        "description": "Adds labels to show an input geometrie's bounding Box",
+        "forks": 0,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Label_Bounding_Box",
+        "lastFoundGit": "2026-12-10T02:23:39.015Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 3,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/README.md?sanitize=true",
+        "searchField": "label_bounding_box barboursmith adds labels to show an input geometrie's bounding box ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Label_Bounding_Box/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0,
+        "userSetAsThumbnail": false,
+        "yyyy": 2026,
+        "repoName": "Label_Bounding_Box",
+        "isLocal": false
+      },
+      "lastReloadedFromGithubAt": 1796892335115,
+      "unitsKey": "Unitless",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.2564,
+      "y": 0.7489,
+      "uniqueID": "id-534",
+      "name": "Scale",
+      "ioValues": [
+        {
+          "name": "Geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Scale Factor",
+          "ioValue": 0.8
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-524",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.1,
+          "uniqueID": "id-525",
+          "name": "Geometry",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0165,
+          "y": 0.16,
+          "uniqueID": "id-526",
+          "name": "Scale Factor",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Code",
+          "x": 0.5359,
+          "y": 0.6739,
+          "uniqueID": "id-527",
+          "ioValues": [
+            {
+              "name": "inputShape",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "scaleFactor",
+              "ioValue": 0.8
+            }
+          ],
+          "interpreterVersion": 0,
+          "code": " \n      //Inputs:[inputShape, scaleFactor]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n      \n      //Takes the address and gets the shape from the library\n      let importedShape = library[inputShape]\n\n      let scaledShape = await Scale(inputShape, scaleFactor);\n      \n      \n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [scaledShape],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n      \n      return shape1\n      \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
+        },
+        {
+          "atomType": "Circle",
+          "x": 0.2832,
+          "y": 0.2764,
+          "uniqueID": "id-528",
+          "ioValues": [
+            {
+              "name": "diameter",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.4154,
+          "y": 0.2547,
+          "uniqueID": "id-529",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 10
+            }
+          ]
+        },
+        {
+          "atomType": "Code",
+          "x": 0.5148,
+          "y": 0.4534,
+          "uniqueID": "id-530",
+          "ioValues": [
+            {
+              "name": "inputShape",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "scaleFactor",
+              "ioValue": 3
+            }
+          ],
+          "interpreterVersion": 0,
+          "code": " \n      //Inputs:[inputShape, scaleFactor]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n      \n      //Takes the address and gets the shape from the library\n      let importedShape = library[inputShape]\n\n      let scaledShape = await Scale(inputShape, scaleFactor);\n      \n      \n      //Shapes stored in the library have tags, a color, a plane, and a bill of materials like this. We don't modify them here\n      let shape1 = {\n        geometry: [scaledShape],\n        tags: importedShape.tags,\n        color: importedShape.color,\n        plane: importedShape.plane,\n        bom: importedShape.bom\n      }\n      \n      return shape1\n      \n      \n      \n          /**\n          To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n          If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n          Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n          https://replicad.xyz/docs/introapp/UserGuide.html \n          Return a replicad object that includes geometry, color, tags and plane. \n      \n      \n          Example Code Atom:\n      \n            Inputs:[shape, x];\n      \n            let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n      \n            return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n      \n            - See more examples at _______ \n      \n      \n          */\n      "
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.7304,
+          "y": 0.3727,
+          "uniqueID": "id-531",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape 2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.6263,
+          "y": 0.2733,
+          "uniqueID": "id-532",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 30
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Readme",
+          "x": 0.8176,
+          "y": 0.2981,
+          "uniqueID": "id-533",
+          "name": "README",
+          "ioValues": [
+            {
+              "name": "value",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "readMeText": "Readme text here",
+          "global": true
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "inputShape",
+          "ap1ID": "id-525",
+          "ap2ID": "id-527"
+        },
+        {
+          "ap2Name": "scaleFactor",
+          "ap1ID": "id-526",
+          "ap2ID": "id-527"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-527",
+          "ap2ID": "id-524"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-528",
+          "ap2ID": "id-529"
+        },
+        {
+          "ap2Name": "inputShape",
+          "ap1ID": "id-529",
+          "ap2ID": "id-530"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-529",
+          "ap2ID": "id-532"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-530",
+          "ap2ID": "id-531"
+        },
+        {
+          "ap2Name": "Shape 2",
+          "ap1ID": "id-532",
+          "ap2ID": "id-531"
+        }
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.abundance?sanitize=true",
+        "dateCreated": "2025-06-26T17:06:11Z",
+        "dateModified": "2026-08-11T01:08:13Z",
+        "description": "Scales the input 2D or 3D geometry by the scale factor",
+        "forks": 1,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Scale",
+        "lastFoundGit": "2026-12-10T18:23:39.077Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 3,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/README.md?sanitize=true",
+        "searchField": "scale barboursmith scales the input 2d or 3d geometry by the scale factor ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Scale/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0.2,
+        "userSetAsThumbnail": false,
+        "yyyy": 2025,
+        "repoName": "Scale",
+        "isLocal": false
+      },
+      "lastReloadedFromGithubAt": 1796929439604,
+      "unitsKey": "Unitless",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0165,
+      "y": 0.16,
+      "uniqueID": "id-565",
+      "name": "Name",
+      "type": "string",
+      "options": []
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.4288,
+      "y": 0.4596,
+      "uniqueID": "id-568",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.554,
+      "y": 0.5128,
+      "uniqueID": "id-574",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 5
+        }
+      ]
+    }
+  ],
+  "allConnectors": [
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-298",
+      "ap2ID": "id-409"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-392",
+      "ap2ID": "id-395"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-393",
+      "ap2ID": "id-396"
+    },
+    {
+      "ap2Name": "Shape",
+      "ap1ID": "id-393",
+      "ap2ID": "id-410"
+    },
+    {
+      "ap2Name": "retain",
+      "ap1ID": "id-394",
+      "ap2ID": "id-395"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-395",
+      "ap2ID": "id-298"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-396",
+      "ap2ID": "id-568"
+    },
+    {
+      "ap2Name": "retain",
+      "ap1ID": "id-397",
+      "ap2ID": "id-400"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-398",
+      "ap2ID": "id-399"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-399",
+      "ap2ID": "id-400"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-400",
+      "ap2ID": "id-568"
+    },
+    {
+      "ap2Name": "retain",
+      "ap1ID": "id-401",
+      "ap2ID": "id-403"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-402",
+      "ap2ID": "id-404"
+    },
+    {
+      "ap2Name": "retain",
+      "ap1ID": "id-403",
+      "ap2ID": "id-408"
+    },
+    {
+      "ap2Name": "Geometry",
+      "ap1ID": "id-403",
+      "ap2ID": "id-534"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-404",
+      "ap2ID": "id-403"
+    },
+    {
+      "ap2Name": "x length",
+      "ap1ID": "id-405",
+      "ap2ID": "id-392"
+    },
+    {
+      "ap2Name": "x",
+      "ap1ID": "id-405",
+      "ap2ID": "id-406"
+    },
+    {
+      "ap2Name": "x",
+      "ap1ID": "id-405",
+      "ap2ID": "id-407"
+    },
+    {
+      "ap2Name": "x length",
+      "ap1ID": "id-406",
+      "ap2ID": "id-394"
+    },
+    {
+      "ap2Name": "xDist",
+      "ap1ID": "id-407",
+      "ap2ID": "id-396"
+    },
+    {
+      "ap2Name": "xDist",
+      "ap1ID": "id-407",
+      "ap2ID": "id-397"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-408",
+      "ap2ID": "id-397"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-409",
+      "ap2ID": "id-1"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-409",
+      "ap2ID": "id-380"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-534",
+      "ap2ID": "id-408"
+    },
+    {
+      "ap2Name": "Part Name",
+      "ap1ID": "id-565",
+      "ap2ID": "id-380"
+    },
+    {
+      "ap2Name": "Text",
+      "ap1ID": "id-565",
+      "ap2ID": "id-393"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-568",
+      "ap2ID": "id-574"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-574",
+      "ap2ID": "id-409"
+    }
+  ],
+  "unitsKey": "MM",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }
