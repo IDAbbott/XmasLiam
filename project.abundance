@@ -70,8 +70,8 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "Liam",
-          "currentEquation": "Xmas"
+          "ioValue": "XmasLiam",
+          "currentEquation": "XmasLiam"
         }
       ],
       "type": null,
@@ -1053,11 +1053,6 @@
       "ap2Name": "remove",
       "ap1ID": "id-534",
       "ap2ID": "id-408"
-    },
-    {
-      "ap2Name": "Part Name",
-      "ap1ID": "id-565",
-      "ap2ID": "id-380"
     },
     {
       "ap2Name": "Text",
